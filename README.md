@@ -1,6 +1,6 @@
 <div align="center">
   <!-- SVG ASCII animado: súbelo a la raíz del repo, junto al README -->
-  <img src="./bedelafuente-ascii-animado.svg" width="700" alt="Animación ASCII de Benjamín" />
+  <img src="./bedelafuente-ascii-animado (1).svg" width="700" alt="Animación ASCII de Benjamín" />
   <br/>
   <!-- Texto que se escribe solo -->
   <a href="https://github.com/BeDeLaFuente">
