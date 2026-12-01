@@ -44,6 +44,7 @@ entrenando  -> jiu-jitsu / boxeo / karate
   <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
 </div>
+
 ## 🔧 Lo que estoy aprendiendo
  
 <div align="center">
