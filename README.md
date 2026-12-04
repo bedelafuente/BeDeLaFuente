@@ -75,7 +75,7 @@ Me interesa automatizar tareas repetitivas, trabajar con contenedores y entender
 </div>
  
 <div align="center">
-  <sub>🥋 Aprendo a lo porfiao', con repetición</sub>
+  <sub>🥋 Aprendo a lo porfiao', con repetición 🥋</sub>
  
 </div>
  
