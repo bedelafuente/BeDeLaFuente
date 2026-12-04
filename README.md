@@ -12,13 +12,12 @@
   <img src="https://img.shields.io/badge/Helper-Data_Center-2EA043?style=flat-square&logo=serverfault&logoColor=white" alt="Rol" />
   <img src="https://komarev.com/ghpvc/?username=BeDeLaFuente&style=flat-square&color=555555&label=visitas" alt="Visitas" />
 </div>
----
  
 ## 👋 Sobre mí
  
 Estudio Ingeniería Civil en Informática y lo que más me enganchó es lo que pasa **detrás** de una aplicación: dónde corre, cómo se despliega y por qué justo ahora dejó de funcionar.
  
-Ando metido en **Cloud, DevOps e infraestructura**. Me gusta Linux, vivir en la terminal y levantar servicios para entender cómo encajan las piezas. También romper algo por accidente y tener que entenderlo de verdad para arreglarlo.
+Ando metido en **Cloud, DevOps e infraestructura**. Me gusta Linux, aprender comandos ¿ y levantar servicios para entender cómo encajan las piezas. También romper algo por accidente y tener que entenderlo de verdad para arreglarlo.
  
 Fuera del pc hago artes marciales (jiu-jitsu, boxeo y karate), veo UFC y, cuando queda tiempo, sigo estudiando informática.
  
@@ -58,7 +57,6 @@ entrenando  -> jiu-jitsu / boxeo / karate
 </div>
 Me interesa automatizar tareas repetitivas, trabajar con contenedores y entender cómo se administra una nube con OpenStack. Voy aprendiendo con proyectos, pruebas y alguna que otra pelea con la configuración.
  
----
  
 ## 🧪 Mi laboratorio
  
@@ -69,17 +67,15 @@ Me interesa automatizar tareas repetitivas, trabajar con contenedores y entender
  
 <!-- Cuando tengas los repos listos, enlázalos: [**Home server**](https://github.com/BeDeLaFuente/tu-repo) -->
  
----
  
 ## 📊 GitHub
  
 <div align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=BeDeLaFuente&theme=github-dark&hide_border=true&background=0D1117" alt="Racha de contribuciones" />
 </div>
----
  
 <div align="center">
-  <sub>🥋 Rompo cosas, las arreglo y de paso aprendo cómo funcionan.</sub>
+  <sub>🥋 Aprendo a lo porfiao', con repetición</sub>
  
 </div>
  
